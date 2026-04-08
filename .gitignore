@@ -1,0 +1,18 @@
+# Локальные артефакты
+__pycache__/
+*.pyc
+.venv/
+
+# Агентские и временные каталоги
+.bg-shell/
+.artifacts/
+screenshots/
+
+# Логи и артефакты запуска
+*.log
+*.out
+*.pid
+
+# ОС / редакторы
+.DS_Store
+Thumbs.db
